@@ -1,7 +1,7 @@
 
 name: Build Urik Azerbaijani QUERTY APK
 
-on:
+'on':
   workflow_dispatch:
 
 permissions:
