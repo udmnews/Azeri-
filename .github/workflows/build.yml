@@ -28,7 +28,7 @@ jobs:
 
       - name: Extract source
         run: |
-          unzip -q Urik-Azeri-QUERTY-source.zip -d source
+          unzip -q Urik-Azeri-QUERTY-compact-keys.zip -d source
           test -f source/Urik-Azeri-QUERTY/gradlew
 
       - uses: gradle/actions/setup-gradle@v4
